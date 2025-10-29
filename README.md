@@ -9,8 +9,5 @@ Aplicación web de quiz interactivo sobre tecnologías web (HTML, CSS, JavaScrip
 
 **RMV** - Paradigmas y Lenguajes de Programación 3 · 2025
 
----
 
-## Licencia
-
-Proyecto educativo - PLP3 2025
+PLP3 2025
